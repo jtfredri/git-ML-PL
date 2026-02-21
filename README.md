@@ -12,7 +12,7 @@ The model is trained on historical seasons and evaluated on the most recent seas
 The dataset contains 4,440 matches with team, match, and performance statistics.
 
 **Target variable**  
-- `FTR` — Full-Time Result (H, D, A)
+- FTR — Full-Time Result (H, D, A)
 
 **Main features**  
 - Elo ratings (team strength)  
@@ -78,10 +78,9 @@ Hyperparameter tuning provided only a small and statistically insignificant impr
 - Expected Goals (xG)  
 - More advanced team strength metrics
 
-**Potential applications**  
-- Betting probability estimates  
-- Fantasy football support  
-- Broadcast analytics
+**Hyperparameter Tuning**  
+- Further refine key Random Forest parameters (e.g., number of trees and tree depth)
+
 
 ## 7. Conclusion
 
